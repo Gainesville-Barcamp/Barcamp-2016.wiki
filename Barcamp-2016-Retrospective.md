@@ -1,5 +1,8 @@
 # Barcamp 2016 Retrospective
 
+Barcamp was held Saturday, March 12th, 2016 at Stuzin Hall at UF. 
+
+Primary organizers were Mike Herchel, Kyle Redon, David Flores, & David Nordstedt
 
 ## Organization
 
@@ -42,6 +45,16 @@
 * Tshirts got in kind of late (1 day to go)
 * Everyone liked them
 * We ordered too many
+
+### Catering
+
+* Publix subs worked out great!
+* We had too much (donated to St Francis House)
+* How much did this cost?
+* Coffee was awesome
+  * Good Amount
+* Breakfast stuff was awesome
+  * Loved the fruit because it was healthy
 
 ### Swag
 
