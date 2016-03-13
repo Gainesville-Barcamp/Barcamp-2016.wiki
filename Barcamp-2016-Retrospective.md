@@ -37,7 +37,7 @@ Primary organizers were Mike Herchel, Kyle Redon, David Flores, & David Nordsted
 
 ### Attendance
 
-* How many attendees did we have? Mike guestimates 50. Why so low?
+* We had 63 attendees according to EventBrite ([See Chart Here](https://www.evernote.com/shard/s443/sh/e8ac129d-1f30-42fa-a404-4e3c85568909/b5900b3302864617b6999b52c38ca3b5/deep/0/Charts.png)). I'm pretty sure this does not include some organizers.
 * Why did so many attendees not show up?
 
 ### Tshirts
